@@ -52,3 +52,14 @@ GPS principal roda na central do carro.
 Se em algum aparelho a distância ou a setinha não vierem certas, o ponto de
 ajuste é o `MapsNotificationListener.kt` (a forma como os campos da notificação
 são lidos varia um pouco entre versões do Google Maps).
+
+## Privacidade
+
+O app processa **tudo localmente no seu aparelho**. Ele usa a permissão de
+acesso a notificações apenas para ler a notificação de navegação do Google Maps
+e exibir a setinha e a distância na tela. **Nenhum dado é coletado, armazenado
+ou enviado para qualquer servidor** — não há internet, contas, nem rastreamento.
+
+## Licença
+
+Distribuído sob a licença **MIT**. Veja o arquivo [LICENSE](LICENSE).
