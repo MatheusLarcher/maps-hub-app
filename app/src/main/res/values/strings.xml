@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Maps HUD</string>
+    <string name="waiting">Aguardando a navegação do Google Maps…</string>
+    <string name="need_access">Toque no botão e ative o acesso às notificações para o "Maps HUD".</string>
+    <string name="grant_button">Permitir acesso às notificações</string>
+    <string name="hud_on">Modo HUD ligado (imagem espelhada para o vidro)</string>
+    <string name="hud_off">Modo HUD desligado</string>
+</resources>

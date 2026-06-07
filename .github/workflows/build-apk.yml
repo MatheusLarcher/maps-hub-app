@@ -1,0 +1,39 @@
+name: Build APK
+
+# Build na nuvem (gratis). Roda a cada push e tambem pode ser
+# disparado manualmente na aba "Actions" do GitHub.
+# Ao terminar, baixe o APK em "Artifacts".
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar Java 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Configurar Android SDK
+        uses: android-actions/setup-android@v3
+
+      - name: Configurar Gradle 8.7
+        uses: gradle/actions/setup-gradle@v3
+        with:
+          gradle-version: '8.7'
+
+      - name: Gerar APK de debug
+        run: gradle assembleDebug
+
+      - name: Publicar o APK
+        uses: actions/upload-artifact@v4
+        with:
+          name: MapsHUD-apk
+          path: app/build/outputs/apk/debug/app-debug.apk
